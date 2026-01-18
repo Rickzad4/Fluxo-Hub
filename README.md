@@ -35,23 +35,16 @@ local function criarBotao(texto, posY, func)
 end
 
 -- Botão 1 - Velocidade
-criarBotao("⚡ Velocidade Rápida", 60, function()
+criarBotao("⚡ Speed", 60, function()
     game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = 50
 end)
 
 -- Botão 2 - Pulo Alto
-criarBotao("🚀 Pulo Alto", 120, function()
+criarBotao("🚀 Inf Jump", 120, function()
     game.Players.LocalPlayer.Character.Humanoid.JumpPower = 120
 end)
 
--- Botão 3 - Resetar Status
-criarBotao("🔄 Resetar", 180, function()
-    local humanoid = game.Players.LocalPlayer.Character.Humanoid
-    humanoid.WalkSpeed = 16
-    humanoid.JumpPower = 50
-end)
-
 -- Botão 4 - Fechar Hub
-criarBotao("❌ Fechar Hub", 240, function()
+criarBotao("❌ Fechar", 240, function()
     ScreenGui:Destroy()
 end)
